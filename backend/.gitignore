@@ -1,0 +1,32 @@
+# Node
+node_modules/
+.env
+
+# Build
+build/
+dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Misc
+*.log
+*.tmp
+
+# Coverage
+coverage/
+
+# Others
+*.bak
+*.old
